@@ -1,4 +1,4 @@
-# Fuentes de investigación (Perplexity)
+# Fuentes de investigación (Perplexity) https://www.perplexity.ai/session/0d47c6d8-05c4-4f37-9449-942810342ed2 
 
 **Enlace compartido del hilo de Perplexity:**
 
